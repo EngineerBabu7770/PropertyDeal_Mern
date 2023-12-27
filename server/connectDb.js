@@ -7,7 +7,7 @@ export const databaseConnect = async () => {
     return mongoose.connection.asPromise()
   } else {
     return mongoose
-      .connect()
+      .connect(process.env.MONGO_URI || "REDACTED_MONGODB_URI")
       .then(() => console.log('Database Connected')).catch((err) => console.log(err))
   }
 }
