@@ -7,6 +7,10 @@
 /client/env
 /server/.env
 /server/env
+.env
+env
+/.env
+/env
 /node_modules
 
 .client/env
@@ -30,6 +34,5 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-.env
 .env.*
 !.env.sample
